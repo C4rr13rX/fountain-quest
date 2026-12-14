@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Fountain</title>
+  <style>
+    :root { --bg:#10151c; --card:#171e27; --border:#2b3a4c; --ink:#f1f5fa; --muted:#a8bacd; --accent:#1b9bea; }
+    body[data-theme="light"] { --bg:#f3f6fa; --card:#ffffff; --border:#cfdbe8; --ink:#132234; --muted:#51657a; --accent:#087fc4; }
+    body[data-theme="emerald"] { --bg:#101a19; --card:#172321; --border:#2b4841; --ink:#eff8f5; --muted:#a6c2b8; --accent:#45c49b; }
+    body[data-theme="sunset"] { --bg:#1b1514; --card:#241c19; --border:#4a342e; --ink:#fbf2ee; --muted:#c8aea3; --accent:#f39a72; }
+    * { box-sizing:border-box; }
+    body { margin:0; width:350px; padding:14px; background:var(--bg); color:var(--ink); font:13.5px/1.45 "Segoe UI",system-ui,sans-serif; }
+    .head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px; }
+    .brand { display:flex; align-items:center; gap:8px; font-weight:800; font-size:16px; letter-spacing:0.04em; }
+    .brand img { width:26px; height:26px; border-radius:6px; }
+    .themes { display:flex; gap:4px; }
+    .tbtn { width:16px; height:16px; border-radius:50%; border:2px solid var(--border); cursor:pointer; padding:0; }
+    .tagline { font-size:11.5px; font-weight:700; color:var(--accent); letter-spacing:0.04em; margin-bottom:10px; }
+    .search { display:flex; gap:6px; margin-bottom:12px; }
+    .search input { flex:1; padding:8px 10px; border-radius:9px; border:1px solid var(--border); background:var(--card); color:var(--ink); font:inherit; }
+    .search button { padding:8px 12px; border-radius:9px; border:0; background:var(--accent); color:#061420; font-weight:750; cursor:pointer; }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:7px; margin-bottom:10px; }
+    .tile { display:flex; flex-direction:column; gap:2px; padding:9px 10px; border-radius:10px; background:var(--card); border:1px solid var(--border); color:var(--ink); text-decoration:none; cursor:pointer; }
+    .tile:hover { border-color:var(--accent); }
+    .tile strong { font-size:12.5px; }
+    .tile span { font-size:11px; color:var(--muted); }
+    .foot { display:flex; justify-content:space-between; align-items:center; font-size:11px; color:var(--muted); padding-top:8px; border-top:1px solid var(--border); }
+    .foot a { color:var(--accent); text-decoration:none; font-weight:700; }
+  </style>
+</head>
+<body data-theme="dark">
+  <div class="head">
+    <div class="brand"><img src="icons/icon-48.png" alt="" /> FOUNTAIN</div>
+    <div class="themes" aria-label="Theme">
+      <button class="tbtn" data-t="dark" style="background:#1b9bea" title="Sanctuary Dark"></button>
+      <button class="tbtn" data-t="light" style="background:#f3f6fa" title="Daylight"></button>
+      <button class="tbtn" data-t="emerald" style="background:#45c49b" title="Emerald"></button>
+      <button class="tbtn" data-t="sunset" style="background:#f39a72" title="Sunset"></button>
+    </div>
+  </div>
+  <div class="tagline">We’re on a quest to know the Bible. · Zero Ads</div>
+  <form class="search" id="searchForm">
+    <input id="q" type="text" placeholder="Jump to verse or topic (e.g. John 1:1)…" autocomplete="off" />
+    <button type="submit">Read</button>
+  </form>
+  <div class="grid">
+    <a class="tile" href="https://fountain.quest/home" target="_blank" rel="noopener"><strong>Sanctuary Home</strong><span>Daily Scripture &amp; Magic Box</span></a>
+    <a class="tile" href="https://fountain.quest/my-church" target="_blank" rel="noopener"><strong>My Church</strong><span>Live Stream &amp; Fellowship</span></a>
+    <a class="tile" href="https://fountain.quest/projects" target="_blank" rel="noopener"><strong>Photo Journals</strong><span>0–9 Visual Story PIN</span></a>
+    <a class="tile" href="https://fountain.quest/games" target="_blank" rel="noopener"><strong>3D Puzzle Arena</strong><span>Tessera Cube &amp; Brackets</span></a>
+    <a class="tile" href="https://fountain.quest/commentary-studio" target="_blank" rel="noopener"><strong>Book Studio</strong><span>Notes to Book · Keep 95%</span></a>
+    <a class="tile" href="https://fountain.quest/affiliate" target="_blank" rel="noopener"><strong>Affiliate Link</strong><span>Earn 10%–20% Recurring</span></a>
+  </div>
+  <div class="foot">
+    <span>Post-Quantum Private</span>
+    <a href="https://fountain.quest/for" target="_blank" rel="noopener">8 Communities →</a>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
